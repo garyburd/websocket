@@ -1,0 +1,3 @@
+go test fuzz v1
+[]byte("c00021AZ918 081ZB0'800A810y008008X080Z1'02CY#x0711809\xd1\xd1\xd1800Y$017c020z#0B00100(0000&")
+bool(false)

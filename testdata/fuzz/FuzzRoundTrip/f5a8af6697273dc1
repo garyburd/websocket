@@ -1,0 +1,8 @@
+go test fuzz v1
+[]byte("000000\xff00")
+bool(false)
+bool(false)
+bool(false)
+int(64)
+[]byte("0")
+[]byte("\r")

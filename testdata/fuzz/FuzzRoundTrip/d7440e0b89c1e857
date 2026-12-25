@@ -1,0 +1,8 @@
+go test fuzz v1
+[]byte("")
+bool(true)
+bool(true)
+bool(true)
+int(19)
+[]byte("")
+[]byte("0")

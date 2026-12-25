@@ -1,0 +1,3 @@
+go test fuzz v1
+[]byte("000010000AX00X00X00X")
+bool(true)

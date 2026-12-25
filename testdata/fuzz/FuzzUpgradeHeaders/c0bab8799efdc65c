@@ -1,0 +1,7 @@
+go test fuzz v1
+string("upgrAde")
+string("weBsoCket")
+string("13")
+string("0000000000000000000000==")
+string("")
+string(",,,,,,,chat,")

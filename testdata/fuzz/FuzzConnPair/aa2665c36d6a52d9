@@ -1,0 +1,3 @@
+go test fuzz v1
+[]byte("0\x14000(2000000120\xf8)0C ")
+bool(false)

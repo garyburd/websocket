@@ -1,0 +1,3 @@
+go test fuzz v1
+[]byte("22B7!82A21\xef227710280%72A729 20700700%1101+22y9#%70280z71z1270YA27Cz27")
+bool(true)

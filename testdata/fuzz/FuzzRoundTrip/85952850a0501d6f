@@ -1,0 +1,8 @@
+go test fuzz v1
+[]byte("0")
+bool(true)
+bool(false)
+bool(true)
+int(144)
+[]byte("1\x001\x001\x001\x001\x001\x001\x001\x00")
+[]byte("0")

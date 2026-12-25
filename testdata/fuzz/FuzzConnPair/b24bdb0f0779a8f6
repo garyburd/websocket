@@ -1,0 +1,3 @@
+go test fuzz v1
+[]byte("\xffZ88B81a222*10c02277\xff80Y")
+bool(true)

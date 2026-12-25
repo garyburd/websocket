@@ -1,0 +1,8 @@
+go test fuzz v1
+[]byte("0é0000€")
+bool(false)
+bool(false)
+bool(true)
+int(64)
+[]byte("0")
+[]byte("\x01\x01\x021")

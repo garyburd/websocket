@@ -1,0 +1,3 @@
+go test fuzz v1
+[]byte("72\x000010B9.1000700017000121\xf1")
+bool(true)

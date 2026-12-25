@@ -1,0 +1,5 @@
+go test fuzz v1
+[]byte("00)0000)0000)0000)00")
+bool(false)
+uint16(113)
+uint16(37)

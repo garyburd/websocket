@@ -1,0 +1,3 @@
+go test fuzz v1
+[]byte("0210(01007202Y7C1C8zZ9Z28'\xe9A8b$(\xe9$0X\xe9%12210210201201A7")
+bool(true)

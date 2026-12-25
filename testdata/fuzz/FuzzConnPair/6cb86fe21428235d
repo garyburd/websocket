@@ -1,0 +1,3 @@
+go test fuzz v1
+[]byte("0\x15010000920y20\xc920\xc9120\xc900010\x19\x1900000")
+bool(false)

@@ -1,0 +1,8 @@
+go test fuzz v1
+[]byte("éééééééö")
+bool(false)
+bool(true)
+bool(false)
+int(87)
+[]byte("0")
+[]byte("\x00")
